@@ -1,0 +1,8 @@
+{
+  "name": "SILLAGE",
+  "description": "Contemporary botanical and mineral perfumery — curated scent wardrobes, apothecary scent bar, and custom discovery sets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

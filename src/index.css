@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-alabaster: #F6F4F0;
+  --color-charcoal: #141414;
+  --color-sand: #E5E2DC;
+  --color-amber-gold: #B89B6A;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F6F4F0;
+    color: #141414;
+    scroll-behavior: smooth;
+  }
+
+  /* Custom subtle architectural scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #F6F4F0;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #D3CEC5;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #9E988E;
+  }
+}
+
+/* Soft studio glass caustic shimmer overlay */
+.caustic-ambient {
+  background-image:
+    radial-gradient(ellipse 65% 40% at 22% 18%, rgba(255, 255, 255, 0.72) 0%, transparent 65%),
+    radial-gradient(ellipse 48% 36% at 78% 28%, rgba(184, 155, 106, 0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 55% 45% at 50% 85%, rgba(229, 226, 220, 0.45) 0%, transparent 75%);
+}
+
+/* Travertine subtle surface grain */
+.travertine-shelf-line {
+  background: linear-gradient(
+    180deg,
+    rgba(229, 226, 220, 0.25) 0%,
+    rgba(20, 20, 20, 0.14) 48%,
+    rgba(255, 255, 255, 0.7) 52%,
+    rgba(229, 226, 220, 0.15) 100%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
